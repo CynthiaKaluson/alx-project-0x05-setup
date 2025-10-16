@@ -2,8 +2,6 @@ import ImageCard from "@/components/common/ImageCard";
 import { ImageProps } from "@/interfaces";
 import { useState } from "react";
 
-
-
 const Home: React.FC = () => {
   const [prompt, setPrompt] = useState<string>("");
   const [imageUrl, setImageUrl] = useState<string>("");
@@ -20,8 +18,8 @@ const Home: React.FC = () => {
   return (
     <div className="flex flex-col items-center min-h-screen bg-gray-100 p-4">
       <div className="flex flex-col items-center">
-        <h1 className="text-4xl font-bold mb-2">Image Generation App</h1>
-        <p className="text-lg text-gray-700 mb-4">
+        <h1 className="text-4xl font-bold mb-2 text-gray-900">Image Generation App</h1>
+        <p className="text-lg text-gray-800 mb-4">
           Generate stunning images based on your prompts!
         </p>
 
@@ -31,15 +29,12 @@ const Home: React.FC = () => {
             value={prompt}
             onChange={(e) => setPrompt(e.target.value)}
             placeholder="Enter your prompt here..."
-            className="w-full p-3 border border-gray-300 rounded-lg mb-4"
+            className="w-full p-3 border border-gray-300 rounded-lg mb-4 text-gray-900 placeholder-gray-600 bg-white"
           />
           <button
             onClick={handleGenerateImage}
-            className="w-full p-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition duration-200"
+            className="w-full p-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition duration-200 font-semibold"
           >
-            {/* {
-              isLoading ? "Loading..." : "Generate Image"
-            } */}
             Generate Image
           </button>
         </div>
